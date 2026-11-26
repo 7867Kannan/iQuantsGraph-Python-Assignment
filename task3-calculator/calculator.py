@@ -11,7 +11,7 @@ def get_positive_number(message):
             value = float(input(message))
 
             if not math.isfinite(value) or value <= 0:
-                print("Please enter zero or a positive number.")
+                print("Please enter a number greater than zero.")
             else:
                 return value
 

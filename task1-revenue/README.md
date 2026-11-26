@@ -72,7 +72,7 @@ The program uses separate functions for revenue name lookup, total calculation a
 
 This makes the code easier to understand and maintain.
 
-## 11. Time Spent
+## 9. Time Spent
 
 Time spent on this task: 3 HOURS.
 

@@ -88,7 +88,7 @@ def process_ips(ips):
     return results
 
 
-# 4. Write CSV file
+# 4. Write results to CSV file
 def write_csv(results):
 
     try:
@@ -99,12 +99,17 @@ def write_csv(results):
             writer.writerow(["ip", "city"])
             writer.writerows(results)
 
-        print("\nCSV file created successfully.")
         logging.info("CSV file created successfully.")
+        print("\nCSV file created successfully.")
+
+        return True
 
     except OSError as error:
-        print("Error writing CSV:", error)
+
         logging.error("CSV writing failed: %s", error)
+        print("\nError writing CSV file:", error)
+
+        return False
 
 
 # 5. Main function
@@ -130,11 +135,14 @@ def main():
 
     results = process_ips(ips)
 
-    write_csv(results)
+    if write_csv(results):
 
-    print("\nIP Geolocation Lookup Completed.")
-    print("Total IP addresses:", len(ips))
+        print("\nIP Geolocation Lookup Completed.")
+        print("Total IP addresses:", len(ips))
 
+    else:
+
+        print("\nIP Geolocation Lookup Failed.")
 
 if __name__ == "__main__":
     main()

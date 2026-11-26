@@ -80,11 +80,12 @@ The program assumes one travel charge and one meal charge per day.
 
 ## 7. Input Validation
 
-The program checks the user inputs.
+The program checks the user inputs before performing calculations.
 
 - Rejects non-numeric balance and cost inputs.
-- Rejects negative balances and costs.
-- Accepts zero balances and costs.
+- Rejects zero and negative balances and costs.
+- Accepts only positive numbers for balances and costs.
+- Checks that card and wallet balances have a maximum of two decimal places.
 - Rejects zero or negative working days.
 - Rejects invalid dates.
 - Displays understandable error messages.
