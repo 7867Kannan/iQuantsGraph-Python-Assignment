@@ -28,7 +28,7 @@ No external Python packages are required.
 
 **Step 2:** Open the terminal or command prompt.
 
-**Step 3:** Go to the `task3-calculator` folder.
+**Step 3:** Navigate to the `task3-calculator` folder.
 
 **Step 4:** Run the following command:
 
@@ -46,7 +46,7 @@ The program asks for the following seven inputs in order:
 4. Meal cost
 5. Travel cost
 6. Number of days
-7. Start date (dd/mm/yyyy)
+7. Start date (`dd/mm/yyyy`)
 
 ## 6. Calculations
 
@@ -85,7 +85,6 @@ The program checks the user inputs before performing calculations.
 - Rejects non-numeric balance and cost inputs.
 - Rejects zero and negative balances and costs.
 - Accepts only positive numbers for balances and costs.
-- Checks that card and wallet balances have a maximum of two decimal places.
 - Rejects zero or negative working days.
 - Rejects invalid dates.
 - Displays understandable error messages.
@@ -99,17 +98,17 @@ The program is divided into three main responsibilities:
 
 **Calculation:** Calculates travel expenses, meal expenses and remaining balances.
 
-**Presentation:** Displays the expense summary and balance status.
+**Presentation:** Displays the expense summary and balance status, including shortage amounts when balances are insufficient.
 
 This structure makes the program easier to understand and maintain.
 
 ## 9. Sample Execution
 
-The file `sample_run.txt` contains sample executions covering normal and invalid input scenarios.
+The file `sample_run.txt` contains a complete sample execution and additional test cases covering normal and invalid input scenarios.
 
 ## 10. Time Spent
 
-Time spent on this task: 4 HOURS
+Time spent on this task: 5 hours.
 
 ## 11. Conclusion
 

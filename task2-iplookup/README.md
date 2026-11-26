@@ -27,7 +27,15 @@ It also records the request status and results in a log file.
 
 Install the required packages from the main project folder:
 
+```bash
+pip install -r requirements.txt
+```
+
+If you are already inside the `task2-iplookup` folder, use:
+
+```bash
 pip install -r ..\requirements.txt
+```
 
 The project uses the Requests library to communicate with the API.
 
@@ -35,10 +43,11 @@ The project uses the Requests library to communicate with the API.
 
 Open the terminal inside the `task2-iplookup` folder.
 
-Run:
+Execute:
 
+```bash
 python ip_lookup.py
-
+```
 
 ## 6. Input
 
@@ -58,14 +67,14 @@ The IP addresses are read at runtime and are not duplicated inside the Python pr
 
 ## 8. Output Files
 
-**ip_locations.csv**
+### ip_locations.csv
 
 Contains two columns:
 
 - `ip`
 - `city`
 
-**ip_lookup.log**
+### ip_lookup.log
 
 Records the timestamp, IP address, HTTP status and city or error reason for each lookup.
 
@@ -92,7 +101,7 @@ If an individual request fails, the program records `Unknown` as the city and co
 
 ## 11. Time Spent
 
-Time spent on this task: 6 HOURS.
+Time spent on this task: 7 hours.
 
 ## 12. Conclusion
 

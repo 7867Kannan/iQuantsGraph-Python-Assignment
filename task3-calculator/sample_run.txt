@@ -1,9 +1,7 @@
-OFFICE COMMUTE CALCULATOR
-SAMPLE EXECUTION AND TEST CASES
+TASK 3 – OFFICE COMMUTE CALCULATOR
 
-========================================
-TEST CASE 1: NORMAL INPUT
-========================================
+The following transcript was captured by executing calculator.py with the inputs shown.
+
 
 ===== OFFICE COMMUTE CALCULATOR =====
 
@@ -43,165 +41,28 @@ End Date: 27/11/2026
 
 =====================================
 
-TEST RESULT: PASS
 
+ADDITIONAL MANUAL TEST SCENARIOS
 
-========================================
-TEST CASE 2: INSUFFICIENT CARD BALANCE
-========================================
+These are scenarios to run separately. Do not treat them as passed until you execute
+and verify them against the final version of calculator.py.
 
-===== OFFICE COMMUTE CALCULATOR =====
+1. Insufficient card balance
+   Inputs: Card balance 100, Travel cost 50, Days 5.
+   Expected: Card shortage of Rs. 150.00; wallet status is checked independently.
 
-Enter your name: Kannan
-Enter card balance: 100
-Enter wallet balance: 1000
-Enter meal cost: 100
-Enter travel cost: 50
-Enter number of days: 5
-Enter start date (dd/mm/yyyy): 23/11/2026
+2. Insufficient wallet balance
+   Inputs: Wallet balance 100, Meal cost 100, Days 5.
+   Expected: Wallet shortage of Rs. 400.00; card status is checked independently.
 
-========== EXPENSE SUMMARY ==========
+3. Invalid numerical input
+   Enter 'abc' for a balance or cost.
+   Expected: The program displays a clear validation message and asks again.
 
-Name: Kannan
+4. Zero working days
+   Enter 0 for the number of days.
+   Expected: The program rejects zero and asks for a positive integer.
 
----------- DAILY EXPENSES ----------
-Travel: Rs. 50.00
-Meals: Rs. 100.00
-Total Daily Expense: Rs. 150.00
-
----------- TOTAL EXPENSES ----------
-Total Travel Expense: Rs. 250.00
-Total Meal Expense: Rs. 500.00
-Total Expense: Rs. 750.00
-
----------- REMAINING BALANCES ----------
-Card Balance: Rs. -150.00
-Wallet Balance: Rs. 500.00
-
----------- BALANCE STATUS ----------
-Card shortage: Rs. 150.00
-Wallet balance is sufficient.
-
----------- OFFICE DURATION ----------
-Start Date: 23/11/2026
-End Date: 27/11/2026
-
-=====================================
-
-TEST RESULT: PASS
-
-
-========================================
-TEST CASE 3: INSUFFICIENT WALLET BALANCE
-========================================
-
-===== OFFICE COMMUTE CALCULATOR =====
-
-Enter your name: Kannan
-Enter card balance: 2000
-Enter wallet balance: 100
-Enter meal cost: 100
-Enter travel cost: 50
-Enter number of days: 5
-Enter start date (dd/mm/yyyy): 23/11/2026
-
-========== EXPENSE SUMMARY ==========
-
-Name: Kannan
-
----------- DAILY EXPENSES ----------
-Travel: Rs. 50.00
-Meals: Rs. 100.00
-Total Daily Expense: Rs. 150.00
-
----------- TOTAL EXPENSES ----------
-Total Travel Expense: Rs. 250.00
-Total Meal Expense: Rs. 500.00
-Total Expense: Rs. 750.00
-
----------- REMAINING BALANCES ----------
-Card Balance: Rs. 1750.00
-Wallet Balance: Rs. -400.00
-
----------- BALANCE STATUS ----------
-Card balance is sufficient.
-Wallet shortage: Rs. 400.00
-
----------- OFFICE DURATION ----------
-Start Date: 23/11/2026
-End Date: 27/11/2026
-
-=====================================
-
-TEST RESULT: PASS
-
-
-========================================
-TEST CASE 4: INVALID NUMERICAL INPUT
-========================================
-
-===== OFFICE COMMUTE CALCULATOR =====
-
-Enter your name: Kannan
-Enter card balance: abc
-Invalid input. Please enter a number.
-Enter card balance: 2000
-Enter wallet balance: 1000
-Enter meal cost: 100
-Enter travel cost: 50
-Enter number of days: 5
-Enter start date (dd/mm/yyyy): 23/11/2026
-
-Expected Result:
-The program rejects the invalid input and asks again.
-
-TEST RESULT: PASS
-
-
-========================================
-TEST CASE 5: ZERO WORKING DAYS
-========================================
-
-===== OFFICE COMMUTE CALCULATOR =====
-
-Enter your name: Kannan
-Enter card balance: 2000
-Enter wallet balance: 1000
-Enter meal cost: 100
-Enter travel cost: 50
-Enter number of days: 0
-Days must be greater than zero.
-Enter number of days: 5
-Enter start date (dd/mm/yyyy): 23/11/2026
-
-Expected Result:
-The program rejects zero days and asks again.
-
-TEST RESULT: PASS
-
-
-========================================
-TEST CASE 6: INVALID START DATE
-========================================
-
-===== OFFICE COMMUTE CALCULATOR =====
-
-Enter your name: Kannan
-Enter card balance: 2000
-Enter wallet balance: 1000
-Enter meal cost: 100
-Enter travel cost: 50
-Enter number of days: 5
-Enter start date (dd/mm/yyyy): 32/11/2026
-Invalid date. Example: 24/11/2026
-Enter start date (dd/mm/yyyy): 23/11/2026
-
-Expected Result:
-The program rejects the invalid date and asks again.
-
-TEST RESULT: PASS
-
-
-========================================
-END OF TEST CASES
-========================================
+5. Invalid start date
+   Enter 32/11/2026.
+   Expected: The program displays an invalid-date message and asks again.

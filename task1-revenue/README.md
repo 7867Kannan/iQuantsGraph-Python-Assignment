@@ -21,27 +21,21 @@ If a revenue ID is not available in the revenue details, the program displays `U
 
 ## 4. Installation
 
-### Installation
+Install Matplotlib using:
 
 ```bash
 pip install matplotlib
 ```
 
-### Run the program
-
-```bash
-python revenue.py
-```
-
-
 ## 5. How to Run
 
 Open the terminal inside the `task1-revenue` folder.
 
-Run:
+Execute:
 
+```bash
 python revenue.py
-
+```
 
 ## 6. How the Program Works
 
@@ -60,8 +54,9 @@ The program displays the total revenue in the terminal.
 
 Expected output:
 
+```text
 Total Revenue: 1181.170
-
+```
 
 It also generates a bar chart showing revenue names and their corresponding amounts.
 
@@ -75,7 +70,7 @@ This makes the code easier to understand and maintain.
 
 ## 9. Time Spent
 
-Time spent on this task: 3 HOURS.
+Time spent on this task: 3 hours.
 
 ## 10. Conclusion
 

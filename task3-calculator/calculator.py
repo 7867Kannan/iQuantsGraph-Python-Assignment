@@ -112,20 +112,29 @@ def display_results(name, card, wallet, meals, travel, days,
 
     print("\n---------- REMAINING BALANCES ----------")
 
-    print(f"Card Balance: Rs. {remaining_card:.2f}")
-    print(f"Wallet Balance: Rs. {remaining_wallet:.2f}")
-
-    print("\n---------- BALANCE STATUS ----------")
-
     if remaining_card >= 0:
-        print("Card balance is sufficient.")
+        print(f"Remaining Card Balance: Rs. {remaining_card:.2f}")
     else:
-        print(f"Card shortage: Rs. {-remaining_card:.2f}")
+        print("Card Balance: Insufficient")
+        print(f"Card Shortage: Rs. {abs(remaining_card):.2f}")
 
     if remaining_wallet >= 0:
-        print("Wallet balance is sufficient.")
+        print(f"Remaining Wallet Balance: Rs. {remaining_wallet:.2f}")
     else:
-        print(f"Wallet shortage: Rs. {-remaining_wallet:.2f}")
+        print("Wallet Balance: Insufficient")
+        print(f"Wallet Shortage: Rs. {abs(remaining_wallet):.2f}")
+
+        print("\n---------- BALANCE STATUS ----------")
+
+        if remaining_card >= 0:
+            print("Card balance is sufficient.")
+        else:
+            print(f"Card shortage: Rs. {-remaining_card:.2f}")
+
+        if remaining_wallet >= 0:
+            print("Wallet balance is sufficient.")
+        else:
+            print(f"Wallet shortage: Rs. {-remaining_wallet:.2f}")
 
     print("\n---------- OFFICE DURATION ----------")
 
