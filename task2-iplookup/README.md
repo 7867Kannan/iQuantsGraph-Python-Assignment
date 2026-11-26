@@ -27,7 +27,7 @@ It also records the request status and results in a log file.
 
 Install the required packages from the main project folder:
 
-pip install -r requirements.txt
+pip install -r ..\requirements.txt
 
 The project uses the Requests library to communicate with the API.
 

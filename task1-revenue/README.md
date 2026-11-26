@@ -21,16 +21,17 @@ If a revenue ID is not available in the revenue details, the program displays `U
 
 ## 4. Installation
 
-Install the required package using:
+### Installation
 
-
+```bash
 pip install matplotlib
+```
 
+### Run the program
 
-Alternatively, install all project dependencies from the main project folder:
-
-
-pip install -r requirements.txt
+```bash
+python revenue.py
+```
 
 
 ## 5. How to Run
